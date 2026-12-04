@@ -1,6 +1,4 @@
-# Temporary files and caches
 __pycache__/
-*.py[cod]
-.DS_Store
-Thumbs.db
-photo.png
+*.pyc
+profile/.cache/
+.env
