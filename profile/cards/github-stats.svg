@@ -83,7 +83,7 @@ text { fill: #F3EEE6; }
     <g transform="translate(250.00,226.00) scale(0.6667)" color="#FF9EB1">
   <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-9 4h5m8 0h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
 </g>
-    <text x="244" y="272" class="font-sans" font-size="28" font-weight="700" fill="#F3EEE6">701</text>
+    <text x="244" y="272" class="font-sans" font-size="28" font-weight="700" fill="#F3EEE6">689</text>
     <text x="244" y="290" class="font-mono" font-size="10.5" fill="#A29C94">12-Mo Contributions</text>
   </g>
   <g>
