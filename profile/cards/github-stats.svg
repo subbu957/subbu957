@@ -83,7 +83,7 @@ text { fill: #F3EEE6; }
     <g transform="translate(250.00,226.00) scale(0.6667)" color="#FF9EB1">
   <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-9 4h5m8 0h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
 </g>
-    <text x="244" y="272" class="font-sans" font-size="28" font-weight="700" fill="#F3EEE6">689</text>
+    <text x="244" y="272" class="font-sans" font-size="28" font-weight="700" fill="#F3EEE6">692</text>
     <text x="244" y="290" class="font-mono" font-size="10.5" fill="#A29C94">12-Mo Contributions</text>
   </g>
   <g>
@@ -91,38 +91,38 @@ text { fill: #F3EEE6; }
     <text x="452" y="124" class="font-sans" font-size="15" font-weight="700" fill="#F3EEE6">Most-Used Languages</text>
     <text x="834" y="124" text-anchor="end" class="font-mono" font-size="10.5" fill="#A29C94">Across Public Repos</text>
 <rect x="452" y="138" width="382" height="10" rx="5" fill="#1A1D22" />
-<rect x="452.00" y="138" width="137.80" height="10" fill="#FFD45C" />
-<rect x="589.80" y="138" width="126.31" height="10" fill="#FF9EB1" />
-<rect x="716.11" y="138" width="101.05" height="10" fill="#FF8A3D" />
-<rect x="817.16" y="138" width="16.46" height="10" fill="#8FD694" />
+<rect x="452.00" y="138" width="166.93" height="10" fill="#FFD45C" />
+<rect x="618.93" y="138" width="119.95" height="10" fill="#FF9EB1" />
+<rect x="738.88" y="138" width="78.69" height="10" fill="#FF8A3D" />
+<rect x="817.57" y="138" width="16.04" height="10" fill="#8FD694" />
 <rect x="833.62" y="138" width="2.00" height="10" fill="#A29C94" />
 
     <circle cx="458" cy="173" r="4.5" fill="#FFD45C" />
     <text x="470" y="177" class="font-sans" font-size="12.5" font-weight="600" fill="#F3EEE6">Python</text>
     <rect x="586" y="169" width="202" height="8" rx="4" fill="#1A1D22" />
-    <rect x="586" y="169" width="82.1" height="8" rx="4" fill="#FFD45C" class="bar-grow" style="animation-delay: 0.00s" />
-    <text x="834" y="177" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">36.0%</text>
+    <rect x="586" y="169" width="99.6" height="8" rx="4" fill="#FFD45C" class="bar-grow" style="animation-delay: 0.00s" />
+    <text x="834" y="177" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">43.7%</text>
 
     <circle cx="458" cy="199" r="4.5" fill="#FF9EB1" />
     <text x="470" y="203" class="font-sans" font-size="12.5" font-weight="600" fill="#F3EEE6">HTML</text>
     <rect x="586" y="195" width="202" height="8" rx="4" fill="#1A1D22" />
-    <rect x="586" y="195" width="75.2" height="8" rx="4" fill="#FF9EB1" class="bar-grow" style="animation-delay: 0.12s" />
-    <text x="834" y="203" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">33.0%</text>
+    <rect x="586" y="195" width="71.6" height="8" rx="4" fill="#FF9EB1" class="bar-grow" style="animation-delay: 0.12s" />
+    <text x="834" y="203" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">31.4%</text>
 
     <circle cx="458" cy="225" r="4.5" fill="#FF8A3D" />
     <text x="470" y="229" class="font-sans" font-size="12.5" font-weight="600" fill="#F3EEE6">JavaScript</text>
     <rect x="586" y="221" width="202" height="8" rx="4" fill="#1A1D22" />
-    <rect x="586" y="221" width="60.2" height="8" rx="4" fill="#FF8A3D" class="bar-grow" style="animation-delay: 0.24s" />
-    <text x="834" y="229" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">26.4%</text>
+    <rect x="586" y="221" width="47.0" height="8" rx="4" fill="#FF8A3D" class="bar-grow" style="animation-delay: 0.24s" />
+    <text x="834" y="229" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">20.6%</text>
 
     <circle cx="458" cy="251" r="4.5" fill="#8FD694" />
     <text x="470" y="255" class="font-sans" font-size="12.5" font-weight="600" fill="#F3EEE6">CSS</text>
     <rect x="586" y="247" width="202" height="8" rx="4" fill="#1A1D22" />
-    <rect x="586" y="247" width="9.8" height="8" rx="4" fill="#8FD694" class="bar-grow" style="animation-delay: 0.36s" />
-    <text x="834" y="255" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">4.3%</text>
+    <rect x="586" y="247" width="9.6" height="8" rx="4" fill="#8FD694" class="bar-grow" style="animation-delay: 0.36s" />
+    <text x="834" y="255" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">4.2%</text>
 
     <circle cx="458" cy="277" r="4.5" fill="#A29C94" />
-    <text x="470" y="281" class="font-sans" font-size="12.5" font-weight="600" fill="#F3EEE6">Dockerfile</text>
+    <text x="470" y="281" class="font-sans" font-size="12.5" font-weight="600" fill="#F3EEE6">Batchfile</text>
     <rect x="586" y="273" width="202" height="8" rx="4" fill="#1A1D22" />
     <rect x="586" y="273" width="4.0" height="8" rx="4" fill="#A29C94" class="bar-grow" style="animation-delay: 0.48s" />
     <text x="834" y="281" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">0.1%</text>

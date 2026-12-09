@@ -44,7 +44,7 @@ text { fill: #F3EEE6; }
     <text x="46" y="38.0" class="font-mono" font-size="11" fill="#FF8A3D" letter-spacing="1.4">ACTIVITY MAP</text>
     <text x="28" y="62.0" class="font-sans" font-size="21" font-weight="700" fill="#F3EEE6">Contribution Calendar</text>
     <rect x="712.4" y="26.0" width="139.6" height="24" rx="12" fill="#1A1D22" stroke="#26292E" />
-    <text x="782.2" y="42.0" text-anchor="middle" class="font-mono" font-size="10.5" fill="#A29C94">689 contributions</text>
+    <text x="782.2" y="42.0" text-anchor="middle" class="font-mono" font-size="10.5" fill="#A29C94">692 contributions</text>
     <line x1="28" y1="76.0" x2="852" y2="76.0" stroke="#26292E" />
   </g><text x="52" y="137.7" text-anchor="end" class="font-mono" font-size="9.5" fill="#A29C94">Mon</text>
 <text x="52" y="167.1" text-anchor="end" class="font-mono" font-size="9.5" fill="#A29C94">Wed</text>
@@ -426,7 +426,8 @@ text { fill: #F3EEE6; }
 <rect x="811.7" y="202.2" width="11.5" height="11.5" rx="2.5" fill="#191C21"><title>2026-12-05: 0 contributions</title></rect>
 <rect x="826.4" y="114.0" width="11.5" height="11.5" rx="2.5" fill="#191C21"><title>2026-12-06: 0 contributions</title></rect>
 <rect x="826.4" y="128.7" width="11.5" height="11.5" rx="2.5" fill="#191C21"><title>2026-12-07: 0 contributions</title></rect>
-<rect x="826.4" y="143.4" width="11.5" height="11.5" rx="2.5" fill="#191C21"><title>2026-12-08: 0 contributions</title></rect><text x="690" y="233" class="font-mono" font-size="10" fill="#A29C94">Less</text>
+<rect x="826.4" y="143.4" width="11.5" height="11.5" rx="2.5" fill="#8E4820" class="cell-pop" style="animation-delay: 0.96s"><title>2026-12-08: 3 contributions</title></rect>
+<rect x="826.4" y="158.1" width="11.5" height="11.5" rx="2.5" fill="#191C21"><title>2026-12-09: 0 contributions</title></rect><text x="690" y="233" class="font-mono" font-size="10" fill="#A29C94">Less</text>
 <rect x="726" y="224" width="11" height="11" rx="2.5" fill="#191C21" />
 <rect x="741" y="224" width="11" height="11" rx="2.5" fill="#4C2A17" />
 <rect x="756" y="224" width="11" height="11" rx="2.5" fill="#8E4820" />
