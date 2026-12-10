@@ -58,28 +58,28 @@ text { fill: #F3EEE6; }
   <g>
     <circle cx="46" cy="162" r="5.5" fill="#0F1012" stroke="#FF8A3D" stroke-width="2.5" class="act-node" style="animation-delay: 0.20s" />
     <rect x="68" y="146" width="784" height="34" rx="9" fill="#15171B" stroke="#26292E" />
-    <text x="84" y="167" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Pushed commits to main · subbu957/subrhamanyam-portfolio</text>
-    <text x="836" y="167" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Nov 22, 2026</text>
+    <text x="84" y="167" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Delete · subbu957/doc-mind-ai</text>
+    <text x="836" y="167" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Dec 08, 2026</text>
   </g>
 
   <g>
     <circle cx="46" cy="204" r="5.5" fill="#0F1012" stroke="#FFD45C" stroke-width="2.5" class="act-node" style="animation-delay: 0.40s" />
     <rect x="68" y="188" width="784" height="34" rx="9" fill="#15171B" stroke="#26292E" />
-    <text x="84" y="209" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Pushed commits to main · subbu957/basic-prohect-in-python</text>
-    <text x="836" y="209" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Nov 20, 2026</text>
+    <text x="84" y="209" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Created branch · subbu957/doc-mind-ai</text>
+    <text x="836" y="209" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Dec 08, 2026</text>
   </g>
 
   <g>
     <circle cx="46" cy="246" r="5.5" fill="#0F1012" stroke="#FF9EB1" stroke-width="2.5" class="act-node" style="animation-delay: 0.60s" />
     <rect x="68" y="230" width="784" height="34" rx="9" fill="#15171B" stroke="#26292E" />
-    <text x="84" y="251" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Starred repository · subbu957/subrhamanyam-portfolio</text>
-    <text x="836" y="251" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Nov 20, 2026</text>
+    <text x="84" y="251" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Pushed commits to main · subbu957/doc-mind-ai</text>
+    <text x="836" y="251" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Dec 08, 2026</text>
   </g>
 
   <g>
     <circle cx="46" cy="288" r="5.5" fill="#0F1012" stroke="#8FD694" stroke-width="2.5" class="act-node" style="animation-delay: 0.80s" />
     <rect x="68" y="272" width="784" height="34" rx="9" fill="#15171B" stroke="#26292E" />
-    <text x="84" y="293" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Starred repository · subbu957/subbu957</text>
-    <text x="836" y="293" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Nov 20, 2026</text>
+    <text x="84" y="293" class="font-sans" font-size="13" font-weight="600" fill="#F3EEE6">Pushed commits to main · subbu957/subrhamanyam-portfolio</text>
+    <text x="836" y="293" text-anchor="end" class="font-mono" font-size="11" fill="#A29C94">Nov 22, 2026</text>
   </g>
 </svg>
