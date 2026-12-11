@@ -227,7 +227,7 @@ text { fill: #F3EEE6; }
     <g transform="translate(716.00,206.00) scale(0.6667)" color="#FF9EB1">
   <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-9 4h5m8 0h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
 </g>
-    <text x="740" y="219" class="font-sans" font-size="18" font-weight="700" fill="#F3EEE6">692</text>
+    <text x="740" y="219" class="font-sans" font-size="18" font-weight="700" fill="#F3EEE6">693</text>
     <text x="716" y="239" class="font-mono" font-size="10.5" fill="#A29C94">Yearly Contribs</text>
   </g>
 
